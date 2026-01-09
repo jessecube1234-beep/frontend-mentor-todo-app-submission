@@ -20,20 +20,34 @@ module.exports = {
     // Allow camelCase class
     "selector-class-pattern": null,
 
-    "at-rule-no-unknown": [true, { ignoreAtRules: ["use", "forward", "mixin", "include", "function"] }],
+    "at-rule-no-unknown": [true, {
+      ignoreAtRules: [
+        "use",
+        "forward",
+        "mixin",
+        "include",
+        "function",
 
-    // Allow rgba
-    "color-function-notation": "legacy",
-    // "color-function-alias-notation": "legacy",
-    
-    // Allow percentages to be decimal numbers rather than strings
-    "alpha-value-notation": "number",
+        // Tailwind / PostCSS
+        "tailwind",
+        "layer",
+        "apply",
+        "variants",
+        "responsive",
+        "theme",
+        "custom-variant"
+      ]
+    }
+    ],
 
-    // Skip scss/no-global-function-names
-    "scss/no-global-function-names": null,
+    // Tailwind modern color syntax
+    "hue-degree-notation": null,
+    "lightness-notation": null,
 
-    //Allow RGBA
-    "color-function-notation": "legacy",
-    //
+    // Tailwind import style
+    "import-notation": null,
+
+    // SCSS variant
+    "scss/at-rule-no-unknown": null
   }
 };
